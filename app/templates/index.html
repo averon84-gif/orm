@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div style="text-align: center; padding: 50px 0;">
+    <h1>🚀 Добро пожаловать в Flask-SQLAlchemy приложение!</h1>
+    <p>Это демонстрация профессиональной структуры проекта с ORM</p>
+    
+    <div style="margin-top: 30px;">
+        <h3>Что вы можете сделать:</h3>
+        <ul style="list-style: none; padding: 0;">
+            <li>📝 Создать пользователя через форму</li>
+            <li>👥 Посмотреть список всех пользователей</li>
+            <li>🔗 Увидеть связи между пользователями и их постами</li>
+            <li>📡 Протестировать REST API</li>
+        </ul>
+    </div>
+    
+    <div style="margin-top: 30px;">
+        <h3>Технологии, которые мы используем:</h3>
+        <p>Flask | SQLAlchemy | SQLite | Jinja2 | Blueprints</p>
+    </div>
+</div>
+{% endblock %}
