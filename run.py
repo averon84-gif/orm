@@ -5,7 +5,7 @@ import os
 
 from app import create_app
 
-# СОЗДАЕМ ПРИЛОЖЕНИЕ С ПОМОЩЬЮ НАШЕЙ ФАБРИКИ
+# СОЗДАЕМ ПРИЛОЖЕНИЕ С ПОМОЩЬЮ НАШЕ Й ФАБРИКИ
 # os.getenv('FLASK_CONFIG') - пытаемся получить конфигурацию из переменной окружения
 # or 'default' - если переменной нет, используем конфигурацию по умолчанию
 app = create_app(os.getenv('FLASK_CONFIG') or 'default')
